@@ -4,7 +4,7 @@
 This project documents the final year project by Yohanna, focused on establishing a secure corporate infrastructure using Virtual Private Network (VPN), Remote Desktop Protocol (RDP), and Active Directory (AD). The aim is to create a secure environment for remote access and corporate resource management.
 
 ## Architecture Diagram
-![Architecture Diagram](architecture_diagram.png)
+![Architecture Diagram](https://github.com/YohNev/asir_projects/blob/main/Diagrama%20Proyecto%20(1).png)
 
 ## Technologies Used
 - **Windows Server 2019**: The backbone of the infrastructure, running essential services.
@@ -30,5 +30,5 @@ This project documents the final year project by Yohanna, focused on establishin
 - Continuous monitoring for any unauthorized access or anomalies.
 
 ## References
-- [Project PDF](link_to_uploaded_pdf_file)
-- [Presentation PPTX](link_to_uploaded_pptx_file)
+- [Project PDF](https://github.com/YohNev/asir_projects/blob/main/Proyecto%20Fin%20de%20Curso%20Yohanna%20Nevado.pdf)
+- [Presentation PPTX](https://github.com/YohNev/asir_projects/blob/main/Presentaci%C3%B3n_PFC_Yohanna_2024-25.pptx)
